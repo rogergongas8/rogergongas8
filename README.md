@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Roger Gonzalbo. Software engineer in Barcelona. A metro line drawn over the Eixample grid, with one station per project: BcnMap, SignCraft, AgentWorld, Miaustico and RepostaHoy.">
+<img src="assets/hero.svg" width="100%" alt="Roger Gonzalbo. Software engineer in Barcelona. A metro line drawn over the Eixample grid, with one station per project: BcnMap, SignCraft, AgentWorld, Miaustico and NutriLabel.">
 
 I spent six years as a race mechanic in the Junior GP World Championship. Now I'm a software engineer at [Quadis](https://www.quadis.es), where I build and maintain the websites of a car dealership group with Laravel and Vue.
 
@@ -36,20 +36,17 @@ A Composer package that turns <i>"an automatic SUV under 25k, not diesel"</i> in
 </tr>
 </table>
 
-### <img src="assets/dot-products.svg" width="16" height="16" alt=""> My own products
+### <img src="assets/dot-products.svg" width="16" height="16" alt=""> My own product
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://www.miaustico.com"><img src="assets/shots/miaustico.jpg" alt="Miaustico home: Practise the Spanish past tenses, one cat at a time"></a>
+</td>
+<td width="50%" valign="top">
 <h4><a href="https://www.miaustico.com">Miaustico</a></h4>
 A Duolingo-style app to practise the Spanish past tenses, with theory lessons, timed drills and multiplayer rooms.
 <br><sub>Next.js, TypeScript, Supabase, Tailwind (<a href="https://github.com/rogergongas8/BSP">code</a>)</sub>
-</td>
-<td width="50%" valign="top">
-<h4><a href="https://www.repostahoy.es">RepostaHoy</a></h4>
-Fuel prices for every petrol station in Spain, updated every 30 minutes from the Ministry's open data. Each page has a short summary written by Claude, and every number in it is checked against the data before it goes live.
-<br><sub>Laravel, MySQL, MapLibre, Claude (<a href="https://github.com/rogergongas8/repostahoy-datos">open dataset</a>)</sub>
 </td>
 </tr>
 </table>

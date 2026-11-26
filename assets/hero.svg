@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="t d">
 <title id="t">Roger Gonzalbo</title>
-<desc id="d">Plano del Eixample de Barcelona con una línea de metro cuyas estaciones son proyectos: BcnMap, SignCraft, AgentWorld, Miaustico y RepostaHoy.</desc>
+<desc id="d">Plano del Eixample de Barcelona con una línea de metro cuyas estaciones son proyectos: BcnMap, SignCraft, AgentWorld, Miaustico y NutriLabel.</desc>
 <style>
   :root { --block:#ECEEF1; --ink:#1F2328; --muted:#59636E; --stopfill:#FFFFFF; --line:#1E9E4A; }
   @media (prefers-color-scheme: dark) {
@@ -32,7 +32,7 @@
 <text x="58" y="190" class="sub">Software engineer in Barcelona.</text>
 <text x="58" y="218" class="sub">I build web products with AI inside them.</text>
 <path id="route" class="route" d="M470 352L600 352L712 240L850 240L942 148L1168 148"/>
-<g class="st" style="animation-delay:0.14s;transform-origin:517px 352px"><circle cx="517" cy="352" r="8" class="stop"/><text x="517" y="386" text-anchor="middle" class="lbl">BcnMap</text></g><g class="st" style="animation-delay:0.72s;transform-origin:674px 278px"><circle cx="674" cy="278" r="8" class="stop"/><text x="694" y="283" text-anchor="start" class="lbl">SignCraft</text></g><g class="st" style="animation-delay:1.20s;transform-origin:815px 240px"><circle cx="815" cy="240" r="8" class="stop"/><text x="815" y="218" text-anchor="middle" class="lbl">AgentWorld</text></g><g class="st" style="animation-delay:1.68s;transform-origin:936px 154px"><circle cx="936" cy="154" r="8" class="stop"/><text x="936" y="132" text-anchor="middle" class="lbl">Miaustico</text></g><g class="st" style="animation-delay:2.28s;transform-origin:1129px 148px"><circle cx="1129" cy="148" r="8" class="stop"/><text x="1129" y="182" text-anchor="middle" class="lbl">RepostaHoy</text></g>
+<g class="st" style="animation-delay:0.14s;transform-origin:517px 352px"><circle cx="517" cy="352" r="8" class="stop"/><text x="517" y="386" text-anchor="middle" class="lbl">BcnMap</text></g><g class="st" style="animation-delay:0.72s;transform-origin:674px 278px"><circle cx="674" cy="278" r="8" class="stop"/><text x="694" y="283" text-anchor="start" class="lbl">SignCraft</text></g><g class="st" style="animation-delay:1.20s;transform-origin:815px 240px"><circle cx="815" cy="240" r="8" class="stop"/><text x="815" y="218" text-anchor="middle" class="lbl">AgentWorld</text></g><g class="st" style="animation-delay:1.68s;transform-origin:936px 154px"><circle cx="936" cy="154" r="8" class="stop"/><text x="936" y="132" text-anchor="middle" class="lbl">Miaustico</text></g><g class="st" style="animation-delay:2.28s;transform-origin:1129px 148px"><circle cx="1129" cy="148" r="8" class="stop"/><text x="1129" y="182" text-anchor="middle" class="lbl">NutriLabel</text></g>
 <circle r="5" class="train" opacity="0">
   <set attributeName="opacity" to="1" begin="2.9s"/>
   <animateMotion dur="9s" begin="2.9s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#route"/></animateMotion>
