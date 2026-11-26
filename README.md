@@ -29,6 +29,7 @@ A macOS app to run Claude Code, Codex, Gemini CLI and other coding agents side b
 <br><sub>macOS, terminal multiplexing, MCP</sub>
 </td>
 <td width="50%" valign="top">
+<img src="assets/car-search.svg" width="100%" alt="The sentence 'an automatic SUV under 25k, not diesel' turned into four search filters">
 <h4>AI car search</h4>
 A Composer package that turns <i>"an automatic SUV under 25k, not diesel"</i> into structured search filters for a dealership catalogue. Works with Claude, Ollama or any OpenRouter model.
 <br><sub>Laravel, PHP, Claude, Ollama, OpenRouter</sub>
@@ -51,34 +52,12 @@ A Duolingo-style app to practise the Spanish past tenses, with theory lessons, t
 </tr>
 </table>
 
-### <img src="assets/dot-saas.svg" width="16" height="16" alt=""> Tools for EU compliance
+### <img src="assets/dot-saas.svg" width="16" height="16" alt=""> Small tools
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://nutrilabel-eu.vercel.app"><img src="assets/shots/nutrilabel.jpg" alt="NutriLabel: nutrition label generator"></a>
-<h4><a href="https://nutrilabel-eu.vercel.app">NutriLabel EU</a></h4>
-Nutrition labels ready for print under EU 1169/2011, with the 14 allergens, cooking losses and wine e-labels.
-</td>
-<td width="50%" valign="top">
-<a href="https://gs1-digital-link-nine.vercel.app"><img src="assets/shots/gs1.jpg" alt="GS1 Digital Link QR generator"></a>
-<h4><a href="https://gs1-digital-link-nine.vercel.app">GS1 Digital Link</a></h4>
-Turns EAN and UPC barcodes into GS1 Digital Link QR codes and EU Digital Product Passports, ready for Sunrise 2027.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://einvoice-xml-studio.vercel.app"><img src="assets/shots/einvoice.jpg" alt="E-Invoice XML Reader"></a>
-<h4><a href="https://einvoice-xml-studio.vercel.app">eInvoice XML Studio</a></h4>
-Opens XRechnung, ZUGFeRD and Factur-X invoices in the browser and turns them into a readable PDF.
-</td>
-<td width="50%" valign="top">
-<a href="https://token-counter-teal.vercel.app"><img src="assets/shots/token-counter.jpg" alt="Token Counter"></a>
-<h4><a href="https://token-counter-teal.vercel.app">Token Counter</a></h4>
-Counts tokens for GPT and Claude and estimates the API cost, with prices updated every day. Nothing leaves your browser.
-</td>
-</tr>
-</table>
+- [**NutriLabel EU**](https://nutrilabel-eu.vercel.app): nutrition labels ready for print under EU 1169/2011, with the 14 allergens and wine e-labels.
+- [**GS1 Digital Link**](https://gs1-digital-link-nine.vercel.app): turns EAN and UPC barcodes into GS1 Digital Link QR codes, the 2D codes shop tills must read by 2027.
+- [**eInvoice XML Studio**](https://einvoice-xml-studio.vercel.app): opens XRechnung, ZUGFeRD and Factur-X invoices in the browser as a readable PDF.
+- [**Token Counter**](https://token-counter-teal.vercel.app): counts tokens for GPT and Claude and estimates the API cost. Nothing leaves your browser.
 
 ### <img src="assets/dot-clients.svg" width="16" height="16" alt=""> For clients
 
