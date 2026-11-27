@@ -17,8 +17,8 @@ A native macOS control room to run cloud and local coding-agent CLIs (Claude Cod
 <td width="50%" valign="top">
 <a href="https://bcnmap.vercel.app"><img src="assets/shots/bcnmap.jpg" alt="BcnMap: the chat answers 'I want to go to Camp Nou by public transport' and the route panel compares walking, Bicing, metro, bus and car on a night map of Barcelona"></a>
 <h4><a href="https://bcnmap.vercel.app">BcnMap</a></h4>
-A live 3D map of Barcelona. Ask the chat <i>"I need to be at Park Güell in 20 minutes and I hate the heat"</i> and it compares walking, Bicing, metro and car with real traffic, weather and bike data, then draws the route — and tells you when to leave home so you don't miss your bus.
-<br><sub>React, MapLibre, deck.gl, Laravel, Reverb, Valhalla, Groq (<a href="https://github.com/rogergongas8/BcnMap">code</a>)</sub>
+A live map of Barcelona at night. Ask the AI <i>"take me to Camp Nou by public transport"</i> and it reads live metro, bus, Bicing and weather data, compares five ways to get there and draws the one that fits what you asked. Metro lines show their live service status, and the nearest stations list their next trains.
+<br><sub>React, MapLibre, deck.gl, Laravel on Vercel, Valhalla, Groq (<a href="https://github.com/rogergongas8/BcnMap">code</a>)</sub>
 </td>
 </tr>
 <tr>
