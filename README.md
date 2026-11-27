@@ -11,7 +11,7 @@ On the side I build products where a language model does real work: it plans a r
 <td width="50%" valign="top">
 <a href="https://github.com/rogergongas8/BcnMap"><img src="assets/shots/bcnmap.jpg" alt="BcnMap: map of the Eixample with search and layer controls"></a>
 <h4><a href="https://github.com/rogergongas8/BcnMap">BcnMap</a></h4>
-A live map of Barcelona. Ask the chat <i>"I need to be at Park Güell in 20 minutes and I hate the heat"</i> and it compares walking, Bicing, metro and car with real traffic, weather and bike data, then draws the route.
+A live map of Barcelona. Ask the chat <i>"I need to be at Park Güell in 20 minutes and I hate the heat"</i> and it compares walking, Bicing, metro and car with real traffic, weather and bike data, then draws the route. Live city data goes into the prompt with every question, and it can tell you when to leave home so you don't miss your bus.
 <br><sub>React, MapLibre, deck.gl, Laravel, Reverb, Valhalla, Groq</sub>
 </td>
 <td width="50%" valign="top">
@@ -31,13 +31,13 @@ A macOS app to run Claude Code, Codex, Gemini CLI and other coding agents side b
 <td width="50%" valign="top">
 <img src="assets/car-search.svg" width="100%" alt="The sentence 'an automatic SUV under 25k, not diesel' turned into four search filters">
 <h4>AI car search</h4>
-A Composer package that turns <i>"an automatic SUV under 25k, not diesel"</i> into structured search filters for a dealership catalogue. Works with Claude, Ollama or any OpenRouter model.
+A Composer package that turns <i>"an automatic SUV under 25k, not diesel"</i> into structured search filters for a dealership catalogue. On a 50,000-car inventory I compared Claude Haiku, which caught price and monthly-fee limits together in 1.2 s, with a classifier that answered in 0.49 s for less than half the cost.
 <br><sub>Laravel, PHP, Claude, Ollama, OpenRouter</sub>
 </td>
 </tr>
 </table>
 
-### <img src="assets/dot-products.svg" width="16" height="16" alt=""> My own product
+### <img src="assets/dot-products.svg" width="16" height="16" alt=""> In use
 
 <table>
 <tr>
@@ -46,7 +46,7 @@ A Composer package that turns <i>"an automatic SUV under 25k, not diesel"</i> in
 </td>
 <td width="50%" valign="top">
 <h4><a href="https://www.miaustico.com">Miaustico</a></h4>
-A Duolingo-style app to practise the Spanish past tenses, with theory lessons, timed drills and multiplayer rooms.
+A Duolingo-style app to practise the Spanish past tenses, with theory lessons, timed drills and multiplayer rooms. I built it with a learning-experience designer, and students in two university language programmes already use it.
 <br><sub>Next.js, TypeScript, Supabase, Tailwind (<a href="https://github.com/rogergongas8/BSP">code</a>)</sub>
 </td>
 </tr>
