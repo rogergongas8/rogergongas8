@@ -23,10 +23,10 @@ Paste your project notes and get an interactive web proposal. The client switche
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/rogergongas8/AgentWorld"><img src="assets/shots/agentworld.jpg" alt="AgentWorld launcher showing several coding agents"></a>
+<a href="https://github.com/rogergongas8/AgentWorld"><img src="assets/shots/agentworld.jpg" alt="AgentWorld control room for coding agents on macOS"></a>
 <h4><a href="https://github.com/rogergongas8/AgentWorld">AgentWorld</a></h4>
-A macOS app to run Claude Code, Codex, Gemini CLI and other coding agents side by side, with shared memory and messages between them.
-<br><sub>macOS, terminal multiplexing, MCP</sub>
+A native macOS control room to run Claude Code, Codex, Gemini CLI and other coding agents side by side in tiled terminals — with isolated git worktrees, shared Markdown/MCP memory, and an interactive codebase dependency map.
+<br><sub>Swift, SwiftUI, SwiftTerm, MCP</sub>
 </td>
 <td width="50%" valign="top">
 <img src="assets/car-search.svg" width="100%" alt="The sentence 'an automatic SUV under 25k, not diesel' turned into four search filters">
@@ -52,12 +52,36 @@ A Duolingo-style app to practise the Spanish past tenses, with theory lessons, t
 </tr>
 </table>
 
-### <img src="assets/dot-saas.svg" width="16" height="16" alt=""> Small tools
+### <img src="assets/dot-saas.svg" width="16" height="16" alt=""> Browser-only micro-tools
 
-- [**NutriLabel EU**](https://nutrilabel-eu.vercel.app): nutrition labels ready for print under EU 1169/2011, with the 14 allergens and wine e-labels.
-- [**GS1 Digital Link**](https://gs1-digital-link-nine.vercel.app): turns EAN and UPC barcodes into GS1 Digital Link QR codes, the 2D codes shop tills must read by 2027.
-- [**eInvoice XML Studio**](https://einvoice-xml-studio.vercel.app): opens XRechnung, ZUGFeRD and Factur-X invoices in the browser as a readable PDF.
-- [**Token Counter**](https://token-counter-teal.vercel.app): counts tokens for GPT and Claude and estimates the API cost. Nothing leaves your browser.
+Single-purpose utilities that run 100% client-side — zero backend, zero tracking. Mostly focused on EU compliance and LLM workflows.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<b><a href="https://nutrilabel-eu.vercel.app">NutriLabel EU</a></b> &nbsp;<sub>EU 1169/2011</sub><br>
+Print-ready nutrition tables with the 14 mandatory allergens and wine e-labels.<br>
+<sub><a href="https://nutrilabel-eu.vercel.app">Live</a> · <a href="https://github.com/rogergongas8/nutrilabel-eu">Code</a> · TypeScript</sub>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://gs1-digital-link-nine.vercel.app">GS1 Digital Link</a></b> &nbsp;<sub>GS1 2027</sub><br>
+Converts EAN/UPC barcodes into 2D GS1 Digital Link QR codes ready for retail POS.<br>
+<sub><a href="https://gs1-digital-link-nine.vercel.app">Live</a> · <a href="https://github.com/rogergongas8/gs1-digital-link">Code</a> · TypeScript</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b><a href="https://einvoice-xml-studio.vercel.app">eInvoice XML Studio</a></b> &nbsp;<sub>EN 16931</sub><br>
+Renders XRechnung, ZUGFeRD and Factur-X XML invoices into readable PDFs right in the browser.<br>
+<sub><a href="https://einvoice-xml-studio.vercel.app">Live</a> · <a href="https://github.com/rogergongas8/einvoice-xml-studio">Code</a> · TypeScript</sub>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://token-counter-teal.vercel.app">Token Counter</a></b> &nbsp;<sub>LLM APIs</sub><br>
+Counts tokens for GPT and Claude models and estimates API cost locally with zero data leaving the browser.<br>
+<sub><a href="https://token-counter-teal.vercel.app">Live</a> · <a href="https://github.com/rogergongas8/token-counter">Code</a> · JavaScript</sub>
+</td>
+</tr>
+</table>
 
 ### <img src="assets/dot-clients.svg" width="16" height="16" alt=""> For clients
 
