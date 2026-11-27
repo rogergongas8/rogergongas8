@@ -37,21 +37,17 @@ A Composer package that turns <i>"an automatic SUV under 25k, not diesel"</i> in
 </tr>
 </table>
 
-### <img src="assets/dot-products.svg" width="16" height="16" alt=""> Native macOS & in use
+### <img src="assets/dot-products.svg" width="16" height="16" alt=""> Native macOS
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/casete-notch.svg" width="100%" alt="Casete: a native macOS utility hidden inside the MacBook notch that expands into Music, File Shelf, Calendar and Shortcuts">
+<img src="assets/shots/casete.jpg" alt="Casete: native macOS notch utility showing Now Playing controls, file shelf, calendar and shortcuts">
+</td>
+<td width="50%" valign="top">
 <h4>Casete</h4>
 A native macOS utility that hides invisibly inside the MacBook notch and expands on hover — or whenever you drag a file near it — into Now Playing controls with artwork-adaptive accents, a temporary file shelf, upcoming calendar events, and quick shortcuts.
 <br><sub>Swift, SwiftUI, AppKit, EventKit</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://www.miaustico.com"><img src="assets/shots/miaustico.jpg" alt="Miaustico home: Practise the Spanish past tenses, one cat at a time"></a>
-<h4><a href="https://www.miaustico.com">Miaustico</a></h4>
-A Duolingo-style app to practise the Spanish past tenses, with theory lessons, timed drills and multiplayer rooms. Built with a learning-experience designer, and already used by students in two university language programmes.
-<br><sub>Next.js, TypeScript, Supabase, Tailwind (<a href="https://github.com/rogergongas8/BSP">code</a>)</sub>
 </td>
 </tr>
 </table>
@@ -61,9 +57,13 @@ A Duolingo-style app to practise the Spanish past tenses, with theory lessons, t
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://kpgraceparts.es"><img src="assets/shots/kpg.jpg" alt="KPG Race Parts online shop"></a>
+<a href="https://www.miaustico.com"><img src="assets/shots/miaustico.jpg" alt="Miaustico home: Practise the Spanish past tenses, one cat at a time"></a>
+<h4><a href="https://www.miaustico.com">Miaustico</a></h4>
+A Duolingo-style app to practise the Spanish past tenses, with theory lessons, timed drills and multiplayer rooms. Built with a learning-experience designer, and already used by students in two university language programmes.
+<br><sub>Next.js, TypeScript, Supabase, Tailwind (<a href="https://github.com/rogergongas8/BSP">code</a>)</sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://kpgraceparts.es"><img src="assets/shots/kpg.jpg" alt="KPG Race Parts online shop"></a>
 <h4><a href="https://kpgraceparts.es">KPG Race Parts</a></h4>
 The online shop of a motorcycle racing parts brand. A custom Shopify theme built on Horizon, with nine sections of my own.
 <br><sub>Shopify, Liquid, JavaScript</sub>
