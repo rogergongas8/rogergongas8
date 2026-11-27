@@ -9,10 +9,10 @@ On the side I build products where a language model does real work: it plans a r
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/rogergongas8/BcnMap"><img src="assets/shots/bcnmap.jpg" alt="BcnMap: map of the Eixample with search and layer controls"></a>
-<h4><a href="https://github.com/rogergongas8/BcnMap">BcnMap</a></h4>
+<a href="https://bcnmap.vercel.app"><img src="assets/shots/bcnmap.jpg" alt="BcnMap: the chat answers 'I want to go to Camp Nou, I'm in a hurry' and the route panel compares walking, Bicing, metro, bus and car"></a>
+<h4><a href="https://bcnmap.vercel.app">BcnMap</a></h4>
 A live map of Barcelona. Ask the chat <i>"I need to be at Park Güell in 20 minutes and I hate the heat"</i> and it compares walking, Bicing, metro and car with real traffic, weather and bike data, then draws the route. Live city data goes into the prompt with every question, and it can tell you when to leave home so you don't miss your bus.
-<br><sub>React, MapLibre, deck.gl, Laravel, Reverb, Valhalla, Groq</sub>
+<br><sub>React, MapLibre, deck.gl, Laravel, Reverb, Valhalla, Groq (<a href="https://github.com/rogergongas8/BcnMap">code</a>)</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://signcraft-mu.vercel.app"><img src="assets/shots/signcraft.jpg" alt="SignCraft landing page: Interactive proposals, not PDFs"></a>
