@@ -42,7 +42,7 @@ A Composer package that turns <i>"an automatic SUV under 25k, not diesel"</i> in
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/shots/casete.jpg" alt="Casete: native macOS notch utility showing Now Playing controls, file shelf, calendar and shortcuts">
+<img src="assets/shots/casete.gif" alt="Casete: cursor moves up to the MacBook notch and expands the native macOS HUD through Music, File Shelf, Calendar and Shortcuts">
 </td>
 <td width="50%" valign="top">
 <h4>Casete</h4>
