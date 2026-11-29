@@ -29,7 +29,7 @@ Paste your project notes and get an interactive web proposal. The client switche
 <br><sub>Nuxt, Vue, Neon Postgres, Drizzle, Stripe, Gemini</sub>
 </td>
 <td width="50%" valign="top">
-<img src="assets/car-search.svg" width="100%" alt="The sentence 'an automatic SUV under 25k, not diesel' turned into four search filters">
+<img src="assets/shots/buscador-ia.gif" width="100%" alt="A car drives in from behind the search bar and parks while the sentence 'an SUV hybrid for the family under 350 a month' becomes search filters">
 <h4>AI car search</h4>
 A Composer package that turns <i>"an automatic SUV under 25k, not diesel"</i> into structured search filters for a dealership catalogue. On a 50,000-car inventory I compared Claude Haiku, which caught price and monthly-fee limits together in 1.2 s, with a classifier that answered in 0.49 s for less than half the cost.
 <br><sub>Laravel, PHP, Claude, Ollama, OpenRouter</sub>
@@ -70,10 +70,6 @@ The online shop of a motorcycle racing parts brand. A custom Shopify theme built
 </td>
 </tr>
 </table>
-
-### <img src="assets/dot-learning.svg" width="16" height="16" alt=""> Exploring now
-
-Smart contract security: I build, break and fix contracts with Foundry on local forks and testnets, and write up each bug.
 
 ---
 
